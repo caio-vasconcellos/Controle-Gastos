@@ -1,0 +1,191 @@
+/* Estilo bem simples, sem nenhuma biblioteca de CSS.
+   A ideia aqui é só deixar a tela organizada e fácil de ler. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f5f7;
+  color: #222;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px 60px;
+}
+
+header h1 {
+  font-size: 26px;
+  margin-bottom: 4px;
+}
+
+header p {
+  margin-top: 0;
+  color: #666;
+}
+
+/* Abas para trocar entre Pessoas / Transações / Totais */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #ddd;
+}
+
+.tab-button {
+  padding: 10px 16px;
+  border: none;
+  background: none;
+  font-size: 15px;
+  cursor: pointer;
+  color: #555;
+  border-bottom: 3px solid transparent;
+}
+
+.tab-button.active {
+  color: #2e5aac;
+  border-bottom-color: #2e5aac;
+  font-weight: bold;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-field label {
+  font-size: 13px;
+  color: #555;
+}
+
+.form-field input,
+.form-field select {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  min-width: 160px;
+}
+
+button[type="submit"],
+.btn-primary {
+  padding: 9px 18px;
+  background-color: #2e5aac;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover,
+.btn-primary:hover {
+  background-color: #24488a;
+}
+
+.btn-danger {
+  padding: 6px 12px;
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-danger:hover {
+  background-color: #a5311f;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th, td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+th {
+  color: #666;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.valor-positivo {
+  color: #1e7e34;
+  font-weight: 600;
+}
+
+.valor-negativo {
+  color: #c0392b;
+  font-weight: 600;
+}
+
+.erro {
+  background-color: #fdecea;
+  color: #a5311f;
+  padding: 10px 14px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.vazio {
+  color: #888;
+  font-style: italic;
+  padding: 12px 0;
+}
+
+.total-geral {
+  background-color: #eef2fb;
+  font-weight: bold;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-receita {
+  background-color: #e3f5e6;
+  color: #1e7e34;
+}
+
+.badge-despesa {
+  background-color: #fdecea;
+  color: #c0392b;
+}

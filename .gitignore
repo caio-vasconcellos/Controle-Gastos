@@ -1,0 +1,17 @@
+# ---------- Back-end (.NET) ----------
+GastosApi/bin/
+GastosApi/obj/
+GastosApi/*.db
+GastosApi/*.db-shm
+GastosApi/*.db-wal
+GastosApi/.vs/
+
+# ---------- Front-end (React / Vite) ----------
+gastos-frontend/node_modules/
+gastos-frontend/dist/
+gastos-frontend/.vscode/
+gastos-frontend/*.log
+
+# ---------- Geral ----------
+.DS_Store
+*.log
